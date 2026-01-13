@@ -1,0 +1,61 @@
+[{
+  "_id": {
+    "$oid": "696258d2d39b3f5baba33209"
+  },
+  "cameraId": {
+    "$oid": "696258bad39b3f5baba331f7"
+  },
+  "zoneId": {
+    "$oid": "696258c7d39b3f5baba331fb"
+  },
+  "objectClasses": [
+    "person"
+  ],
+  "confidence": 0.95,
+  "severity": 3,
+  "description": "Person detected in restricted zone",
+  "userId": {
+    "$oid": "696257aca7d99e8229e8802e"
+  },
+  "timestamp": {
+    "$date": "2026-01-10T13:49:06.728Z"
+  },
+  "createdAt": {
+    "$date": "2026-01-10T13:49:06.732Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-10T13:49:06.732Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69625c285a1b525ed463660c"
+  },
+  "cameraId": {
+    "$oid": "69625bf05a1b525ed46365f0"
+  },
+  "zoneId": {
+    "$oid": "69625c1b5a1b525ed46365fe"
+  },
+  "objectClasses": [
+    "person",
+    "dog"
+  ],
+  "confidence": 0.87,
+  "severity": 2,
+  "description": "Person and dog detected in backyard",
+  "userId": {
+    "$oid": "696257aca7d99e8229e8802e"
+  },
+  "timestamp": {
+    "$date": "2026-01-10T14:03:20.491Z"
+  },
+  "createdAt": {
+    "$date": "2026-01-10T14:03:20.492Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-10T14:03:20.492Z"
+  },
+  "__v": 0
+}]

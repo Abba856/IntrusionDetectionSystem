@@ -1,0 +1,49 @@
+[{
+  "_id": {
+    "$oid": "696258bad39b3f5baba331f7"
+  },
+  "name": "Front Door Camera",
+  "rtspUrl": "rtsp://192.168.1.100:554/stream1",
+  "enabled": true,
+  "fps": 15,
+  "width": 1920,
+  "height": 1080,
+  "detectionEnabled": true,
+  "status": "disconnected",
+  "location": "Main Entrance",
+  "userId": {
+    "$oid": "696257aca7d99e8229e8802e"
+  },
+  "createdAt": {
+    "$date": "2026-01-10T13:48:42.084Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-10T13:48:42.084Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69627fea8003d86b34d5fdcb"
+  },
+  "name": "Test Camera",
+  "rtspUrl": "rtsp://example.com/test",
+  "username": "admin",
+  "password": "password",
+  "enabled": true,
+  "fps": 15,
+  "width": 1920,
+  "height": 1080,
+  "detectionEnabled": true,
+  "status": "disconnected",
+  "userId": {
+    "$oid": "696272057421758112fc533d"
+  },
+  "createdAt": {
+    "$date": "2026-01-10T16:35:54.970Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-10T16:35:54.970Z"
+  },
+  "__v": 0
+}]

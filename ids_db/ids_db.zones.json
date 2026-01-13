@@ -1,0 +1,110 @@
+[{
+  "_id": {
+    "$oid": "696258c7d39b3f5baba331fb"
+  },
+  "name": "Main Entry Zone",
+  "cameraId": {
+    "$oid": "696258bad39b3f5baba331f7"
+  },
+  "zoneType": "restricted",
+  "enabled": true,
+  "intrusionTimeout": 30,
+  "minObjects": 1,
+  "severity": 3,
+  "description": "Primary entrance monitoring zone",
+  "points": [
+    {
+      "x": 100,
+      "y": 100,
+      "_id": {
+        "$oid": "696258c7d39b3f5baba331fc"
+      }
+    },
+    {
+      "x": 500,
+      "y": 100,
+      "_id": {
+        "$oid": "696258c7d39b3f5baba331fd"
+      }
+    },
+    {
+      "x": 500,
+      "y": 400,
+      "_id": {
+        "$oid": "696258c7d39b3f5baba331fe"
+      }
+    },
+    {
+      "x": 100,
+      "y": 400,
+      "_id": {
+        "$oid": "696258c7d39b3f5baba331ff"
+      }
+    }
+  ],
+  "userId": {
+    "$oid": "696257aca7d99e8229e8802e"
+  },
+  "createdAt": {
+    "$date": "2026-01-10T13:48:55.687Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-10T13:48:55.687Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69625c1b5a1b525ed46365fe"
+  },
+  "name": "Backyard Motion Zone",
+  "cameraId": {
+    "$oid": "69625bf05a1b525ed46365f0"
+  },
+  "zoneType": "monitored",
+  "enabled": false,
+  "intrusionTimeout": 30,
+  "minObjects": 1,
+  "severity": 4,
+  "description": "Temporarily disabled for maintenance",
+  "points": [
+    {
+      "x": 50,
+      "y": 50,
+      "_id": {
+        "$oid": "69625c1b5a1b525ed46365ff"
+      }
+    },
+    {
+      "x": 450,
+      "y": 50,
+      "_id": {
+        "$oid": "69625c1b5a1b525ed4636600"
+      }
+    },
+    {
+      "x": 450,
+      "y": 350,
+      "_id": {
+        "$oid": "69625c1b5a1b525ed4636601"
+      }
+    },
+    {
+      "x": 50,
+      "y": 350,
+      "_id": {
+        "$oid": "69625c1b5a1b525ed4636602"
+      }
+    }
+  ],
+  "userId": {
+    "$oid": "696257aca7d99e8229e8802e"
+  },
+  "createdAt": {
+    "$date": "2026-01-10T14:03:07.445Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-10T14:03:47.746Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "696257aca7d99e8229e8802e"
+  },
+  "username": "testuser",
+  "email": "testuser@example.com",
+  "password": "$2a$10$FE4N2KXD0rWO7KKzkSkogOXUyZTFmmI7dOqr09Ev6/uUBPYhl.MXO",
+  "role": "user",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-01-10T13:44:12.798Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-10T14:53:52.185Z"
+  },
+  "__v": 0,
+  "lastLogin": {
+    "$date": "2026-01-10T14:53:52.173Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "696272057421758112fc533d"
+  },
+  "username": "admin",
+  "email": "admin@ids.local.com",
+  "password": "$2a$10$4mwiG9EsBzK7an2npXgzpuMbNuVC4UNfsCgUla2X8oS.RSUbLQM7C",
+  "role": "admin",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-01-10T15:36:37.337Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-10T16:42:03.901Z"
+  },
+  "__v": 0,
+  "lastLogin": {
+    "$date": "2026-01-10T16:42:03.898Z"
+  }
+}]
